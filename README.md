@@ -1,10 +1,12 @@
-<div align="center">
+<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=E90FF&height=120&section=header"/> 
 
+<div align="center">
+  
 # Richard Santos Pereira
 **Backend .NET Developer** · Microsserviços · Mensageria · Cloud & Observabilidade
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/richardsantox/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seuemail@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:richardsantoscode@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/richardsantox)
 
 </div>
@@ -27,11 +29,11 @@ Desenvolvedor **Backend .NET** com **4 anos de experiência** no desenvolvimento
 **Linguagens, Frameworks & Acesso a Dados**
 <br/>
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET 8](https://img.shields.io/badge/.NET_8-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-7D2BB5?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-7D2BB5?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Entity Framework](https://img.shields.io/badge/Entity_Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Dapper](https://img.shields.io/badge/Dapper-38BDF8?style=for-the-badge&logo=nuget&logoColor=white)
-![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Dapper](https://img.shields.io/badge/Dapper-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![xUnit](https://img.shields.io/badge/xUnit-3183C4?style=for-the-badge&logo=dotnet&logoColor=white)
 
 **Bancos de Dados & Mensageria**
 <br/>
@@ -67,3 +69,5 @@ Desenvolvedor **Backend .NET** com **4 anos de experiência** no desenvolvimento
   <img height="165em" src="https://github-readme-stats.vercel.app/api?username=richardsantox&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
   <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=richardsantox&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" />
 </div>
+
+<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=E90FF&height=120&section=footer"/>
