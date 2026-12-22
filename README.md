@@ -1,47 +1,71 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=E90FF&height=120&section=header"/> 
-
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=00FF00&size=35&center=true&vCenter=true&width=1000&lines=OLÁ,+MEU+NOME+É+RICHARD;Tenho+22+anos;Moro+em+Rio+Grande+da+Serra,+SP;Sou+um+Desenvolvedor+Backend+|+.NET;BEM+VINDOS!+:%29)](https://git.io/typing-svg)
-
+<!-- Banner Superior Minimalista -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:512BD4&height=180&section=header&text=Richard%20Santos%20Pereira&fontSize=36&fontColor=ffffff&fontAlignY=38&desc=Backend%20.NET%20Developer%20%7C%20Microsserviços%20%7C%20Cloud%20%26%20Mensageria&descSize=16&descAlignY=58" width="100%" />
+</div>
 
 <div align="center">
-  <h4>
-    <p>Pronomes Ele/Elle/He 🍀</p>
-    <p>Fullstack .NET na Generation Brasil 🚀</p> 
-    <p>Análise e Desenvolvimento de Sistemas na Faculdade Impacta 📚</p> 
-    <p>Entusiasta da programação  ❤</p>
-    <p>Contatos 👇🏾 </p>
-  </h4>
-</div>
- 
- <div align="center"> 
-   <a href = "mailto:rsantox@outlook.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-   <a href="https://www.linkedin.com/in/richardsantox/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  <a href="https://www.instagram.com/rsantox_/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-</div>
-</div>
   
-<hr>
-<div style="display: inline_block" align="center"><br>
- 
-  <img align="center" alt="Richard-C#" src="https://seeklogo.com/images/C/c-sharp-c-logo-02F17714BA-seeklogo.com.png" width="40" height="40"/> 
-  <img align="center" alt="Richard-.Netcore" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/.NET_Core_Logo.svg/1200px-.NET_Core_Logo.svg.png" width="40" height="40"/> 
-  <img align="center" alt="Richard-Asp.Net" src="https://softwareasli.com/wp-content/uploads/2019/08/ASP.NET_.png" width="60" height="50"/>
-  <img align="center" alt="Richard-SqlServer" src="https://img.icons8.com/color/480/microsoft-sql-server.png" width="50" height="40"/>
-  <img align="center" alt="Richard-MySQL" src="https://icongr.am/devicon/mysql-original.svg?size=128&color=currentColor" width="50" height="40"/>
-  <img align="center" alt="Richard-Postman" src="https://user-images.githubusercontent.com/102272830/174455419-6fad00e8-c3d4-4eba-97bf-ba985b235111.png" width="35" height="35"/>
-  <img align="center" alt="Richard-VSCode" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"  width="43" height="33" />
-  <img align="center" alt="Richard-VS" src="https://visualstudio.microsoft.com/wp-content/uploads/2021/10/Product-Icon.svg"  width="45" height="35" />
-  <img align="center" alt="Richard-HTML" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="45" height="35" />
-  <img align="center" alt="Richard-CSS" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="45" height="35" />
-  <img align="center" alt="Richard-JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" height="35" />
-  <img align="center" alt="Richard-Ts" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Typescript_logo_2020.svg/1024px-Typescript_logo_2020.svg.png" width="35" height="35"/>
-  <img align="center" alt="Richard-BootStrap" src="https://user-images.githubusercontent.com/102272830/174455281-2f78d0fd-1454-4928-a568-523273cb3a94.png" width="40" height="45"/>
-  <img align="center" alt="Richard-React" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/2300px-React-icon.svg.png" width="45" height="35" />
-  <img align="center" alt="Richard-Git" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original-wordmark.svg" width="65" height="65"/>
- 
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/richardsantox/)
+  [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seuemail@gmail.com)
+  [![Portfolio / GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/richardsantox)
+
 </div>
 
-  
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=E90FF&height=120&section=footer"/>
+<br/>
 
+### 👨‍💻 Sobre mim
+
+Desenvolvedor **Backend .NET** com **4 anos de experiência** no desenvolvimento, evolução e sustentação de sistemas distribuídos de alta disponibilidade no **setor bancário e financeiro**.
+
+- 🏗️ Experiência na construção de **Microsserviços**, **BFFs (Backend for Frontend)** e integrações críticas em ambientes bancários.
+- ⚡ Foco em **performance, resiliência e escalabilidade** utilizando processamento assíncrono, filas de retentativa (Retry/DLQ) e boas práticas de arquitetura.
+- 🔍 Vivência em ciclos de **CI/CD, containers e observabilidade** em ambientes de produção.
+- 📍 São Paulo — Brasil *(Ele/He)*
+
+---
+
+### 🛠️ Stack & Ecossistema Técnico
+
+**Linguagens & Frameworks**
+<br/>
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![.NET 8](https://img.shields.io/badge/.NET_8-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Entity Framework](https://img.shields.io/badge/Entity_Framework-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+
+**Bancos de Dados & Mensageria**
+<br/>
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Couchbase](https://img.shields.io/badge/Couchbase-EA2328?style=for-the-badge&logo=couchbase&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
+
+**Cloud, Containers & DevOps**
+<br/>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+**API Gateways & Observabilidade**
+<br/>
+![Apigee](https://img.shields.io/badge/Apigee-FFA500?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Dynatrace](https://img.shields.io/badge/Dynatrace-1496FF?style=for-the-badge&logo=dynatrace&logoColor=white)
+
+---
+
+### 📊 Estatísticas no GitHub
+
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=richardsantox&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=richardsantox&layout=compact&langs_count=6&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
+</div>
+
+<!-- Banner Inferior -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:512BD4&height=100&section=footer" width="100%" />
+</div>
